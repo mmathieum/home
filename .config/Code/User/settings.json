@@ -23,6 +23,7 @@
     "explorer.confirmDelete": false,
     "explorer.confirmDragAndDrop": false,
     "github.copilot.editor.enableAutoCompletions": true,
+    "github.copilot.autoModelSelection.defaultTier": "efficiency",
     "gradle.autoDetect": "off",
     "git.confirmSync": false,
     "remoteHub.commitDirectlyWarning": "off",
@@ -188,6 +189,19 @@
     "chat.tools.urls.autoApprove": {
         "https://code.visualstudio.com": true,
         "https://github.com/microsoft/vscode/wiki/*": true,
-        "https://detekt.dev": true
-    }
+        "https://detekt.dev": true,
+        "https://developers.google.com": {
+            "approveRequest": true,
+            "approveResponse": false
+        },
+        "https://developer.android.com": {
+            "approveRequest": true,
+            "approveResponse": false
+        }
+    },
+    "intellij.region": "americas",
+    "intellij.dataSharing": "none",
+    "terminal.integrated.initialHint": false,
+    "update.showReleaseNotes": false,
+    "chat.viewSessions.orientation": "stacked"
 }
